@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: globus-sdk
-  version: 4.10.0
+  version: "4.11.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name | replace('-', '_') }}-${{ version }}.tar.gz
-  sha256: d89b9a46079859c920b7402025ad25a5cbf5115b03b1f91f4d7f7e083cd310b1
+  sha256: 242c3f242c237a0ec6046086ba28a84b2fba9f1c5ee8806df2fa4f502c3797a6
 
 build:
   number: 0
